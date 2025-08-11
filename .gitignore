@@ -1,0 +1,37 @@
+# ---- Environment files ----
+.env
+*.env
+
+# ---- Python cache / build ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# ---- Node / Angular build ----
+node_modules/
+dist/
+build/
+
+# ---- Docker artifacts ----
+*.pid
+*.log
+docker-compose.override.yml
+
+# ---- OS-specific junk ----
+.DS_Store
+Thumbs.db
+
+# ---- VS Code / Editor settings ----
+.vscode/
+.idea/
+
+# ---- Submodule specific ----
+# Ignore backend & frontend git data (since they are submodules)
+bistropulse/.git
+bistropulse_backend/.git
+
+# ---- Temporary / misc ----
+*.tmp
+*.swp
