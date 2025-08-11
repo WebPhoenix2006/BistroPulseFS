@@ -1,0 +1,9 @@
+[submodule "bistropulse"]
+	path = bistropulse
+	url = https://github.com/WebPhoenix2006/bistropulse.git
+[submodule "bistropulse-backend"]
+	path = bistropulse-backend
+	url = https://github.com/WebPhoenix2006/bistropulse_backend.git
+[submodule "bistropulse_backend"]
+	path = bistropulse_backend
+	url = https://github.com/WebPhoenix2006/bistropulse_backend.git
